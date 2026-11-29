@@ -1,0 +1,8 @@
+Started (UTC): 2026-11-29T08:37:30+00:00
+Finished (UTC): 2026-11-29T08:37:42+00:00
+URL: http://127.0.0.1:8899/api/v1/version
+Requests: 200
+Valid HTTP 200 responses: 200
+v1.0.0: 179 / 200 = 89.50% (target 90%, -0.50 pp)
+v2.0.0: 21 / 200 = 10.50% (target 10%, +0.50 pp)
+Errors: 0

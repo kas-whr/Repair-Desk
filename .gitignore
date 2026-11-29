@@ -12,7 +12,7 @@
 *.test
 
 *.mp4
-logs/releases/
+logs/
 
 # Code coverage profiles and other test artifacts
 *.out
